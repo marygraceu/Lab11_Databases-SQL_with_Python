@@ -1,0 +1,4 @@
+(1, 'Anna Reyes', 'BS ECE', 4)
+(3, 'Mika Santos', 'BS CE', 2)
+(4, 'Mary Grace D. Pena', 'BS ECE', 1)
+(5, 'Test Student', 'BS ECE', 'Invalid')
